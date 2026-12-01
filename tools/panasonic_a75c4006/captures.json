@@ -1,0 +1,182 @@
+{
+ "remote": "Panasonic A75C4006 (自宅リビング)",
+ "captured": "2026-12-01 via ZS06 learn mode (zigbee2mqtt/0xf84477fffee3c68b), home HA",
+ "captures": [
+  {
+   "capture": "20:49:26",
+   "mode": "cool",
+   "temp": 25,
+   "fan": "auto",
+   "vswing": "auto",
+   "hswing": "auto",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e00400393280af0d000ee0000086c000e1"
+  },
+  {
+   "capture": "20:51:34",
+   "mode": "cool",
+   "temp": 16,
+   "fan": "auto",
+   "vswing": "auto",
+   "hswing": "auto",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e00400392080af0d000ee0000286c000d1"
+  },
+  {
+   "capture": "20:52:24",
+   "mode": "cool",
+   "temp": 30,
+   "fan": "auto",
+   "vswing": "auto",
+   "hswing": "auto",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e00400393c80af0d000ee0000286c000ed"
+  },
+  {
+   "capture": "20:53:25",
+   "mode": "cool",
+   "temp": 25,
+   "fan": "auto",
+   "vswing": "auto",
+   "hswing": "auto",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e00400393280af0d000ee0000086c000e1"
+  },
+  {
+   "capture": "20:54:16",
+   "mode": "cool",
+   "temp": 29,
+   "fan": "auto",
+   "vswing": "auto",
+   "hswing": "auto",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e00400393a80af0d000ee0000086c000e9"
+  },
+  {
+   "capture": "20:55:05",
+   "mode": "heat",
+   "temp": 22,
+   "fan": "auto",
+   "vswing": "1",
+   "hswing": "auto",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e00400492c80a10d000ee0000086c000dd"
+  },
+  {
+   "capture": "20:59:15",
+   "mode": "heat",
+   "temp": 23,
+   "fan": "quiet",
+   "vswing": "1",
+   "hswing": "auto",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e00400492e80310d000ee0200086c0008f"
+  },
+  {
+   "capture": "21:00:18",
+   "mode": "heat",
+   "temp": 24,
+   "fan": "1",
+   "vswing": "1",
+   "hswing": "auto",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e00400493080310d000ee0000086c00071"
+  },
+  {
+   "capture": "21:01:37",
+   "mode": "heat",
+   "temp": 25,
+   "fan": "4",
+   "vswing": "1",
+   "hswing": "auto",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e00400493280710d000ee0000086c000b3"
+  },
+  {
+   "capture": "21:03:07",
+   "mode": "heat",
+   "temp": 26,
+   "fan": "4",
+   "vswing": "1",
+   "hswing": "1",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e004004934807106000ee0000086c000ae"
+  },
+  {
+   "capture": "21:04:18",
+   "mode": "heat",
+   "temp": 27,
+   "fan": "4",
+   "vswing": "1",
+   "hswing": "2",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e004004936807107000ee0000086c000b1"
+  },
+  {
+   "capture": "21:05:30",
+   "mode": "heat",
+   "temp": 28,
+   "fan": "4",
+   "vswing": "1",
+   "hswing": "7",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e00400493880710c000ee0000086c000b8"
+  },
+  {
+   "capture": "21:06:31",
+   "mode": "heat",
+   "temp": 29,
+   "fan": "4",
+   "vswing": "5",
+   "hswing": "7",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e00400493a80750c000ee0000086c000be"
+  },
+  {
+   "capture": "21:07:08",
+   "mode": "heat",
+   "temp": 29,
+   "fan": "4",
+   "vswing": "5",
+   "hswing": "7",
+   "power": false,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e00400483a80750c000ee0000086c000bd"
+  },
+  {
+   "capture": "21:08:29",
+   "mode": "cool",
+   "temp": 20,
+   "fan": "2",
+   "vswing": "3",
+   "hswing": "4",
+   "power": true,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e004003928804309000ee0000086c00067"
+  },
+  {
+   "capture": "21:08:58",
+   "mode": "cool",
+   "temp": 20,
+   "fan": "2",
+   "vswing": "3",
+   "hswing": "4",
+   "power": false,
+   "frame1": "0220e00400000006",
+   "frame2": "0220e004003828804309000ee0000086c00066"
+  }
+ ]
+}
